@@ -1,5 +1,6 @@
+```text
 ==================================================
-Funzionalità Implementate
+1. Funzionalità Implementate 
 ==================================================
 
 Days Below offre un set di meccaniche mirate a simulare un'esperienza GDR di sopravvivenza in 2D. Le principali funzionalità includono:
